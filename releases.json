@@ -1,0 +1,44 @@
+{
+  "latest": "1.0.1",
+  "download_page": "https://gcode.jjme.us/",
+  "releases": [
+    {
+      "version": "1.0.1",
+      "date": "2026-12-10",
+      "changes": [
+        "New JJME look: GCODE Tuner logo and app icon, black and green dark theme, G-code colored by word type, and a status bar.",
+        "Light theme option: View > Toggle dark / light theme (Ctrl+D) or the button at top right. Your choice is remembered.",
+        "Update check runs on its own: a Download update button appears when a new version is out, with these notes and the new changes highlighted.",
+        "Downloads now come from gcode.jjme.us. The download zip is password-locked; in-app updates open it on their own.",
+        "Setup card: Print... and Save as PDF... buttons.",
+        "Speed tuner now runs on the Viper (6,000 rpm) and VF3 (8,000 rpm), and says on screen when a machine has no max rpm on file.",
+        "Max cutting feed per machine from the maker's specs (estimates; check Machine setup > Specs). Feed % and the speed tuner never go over it.",
+        "Tuned and scaled speeds round to the nearest 100 rpm and feeds to whole numbers. Taps keep exact values.",
+        "No warning for machines marked down.",
+        "Viper G28: one warning per program that says what G28 and G30 do on this Fanuc control."
+      ],
+      "zip_url": "https://github.com/jjmeforge/gcode-tuner-releases/releases/download/v1.0.1/GCODE-Tuner-v1.0.1-Windows.zip"
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-12-09",
+      "changes": [
+        "First full release.",
+        "Faster conversion of large (1 MB) programs.",
+        "One holder-taper warning per program on CAT50 machines (VF5, Viper) instead of one per tool."
+      ],
+      "zip_url": ""
+    },
+    {
+      "version": "1.0.0-alpha.5",
+      "date": "2026-12-08",
+      "changes": [
+        "Apply and Save Selected / Apply and Save All buttons next to Apply.",
+        "Operator setup card and backplot (Ctrl+B).",
+        "Haas end home keeps the posted rotary home; Viper O-line % fix; VF5 and VF3SS DNC at 1 MB.",
+        "Version stamp comment in every output file."
+      ],
+      "zip_url": ""
+    }
+  ]
+}
