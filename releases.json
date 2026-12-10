@@ -1,7 +1,22 @@
 {
-  "latest": "1.0.1",
+  "latest": "2.0.0",
   "download_page": "https://gcode.jjme.us/",
   "releases": [
+    {
+      "version": "2.0.0",
+      "date": "2026-12-10",
+      "changes": [
+        "New desktop app: Tuner, Backplot and Settings tabs in the new JJME look. Updating from 1.0.1 installs it and opens it; your machine settings and job folders carry over.",
+        "Side-by-side Original and New Gcode editors with color-coded changes, synced scrolling and Find/Replace. Hand edits are highlighted line by line.",
+        "Missing O numbers are added for machines that need one (your Program #, or O1001 and up) and shown as a note, not a warning.",
+        "DNC over a machine's limit shows as \"DNC recommended\" with the size and the limit.",
+        "End home replaces a posted X0. Y0. park and labels the ending, e.g. (BRING TO FRONT) for ZY only. Viper and Fadal keep the posted ending and say so.",
+        "Tool list print (Ctrl+P): job, machine, date, original and new program, and one large row per tool with RPM and feed.",
+        "Settings tab: edit every machine with shop values shown, the full tool list per machine, job folder pattern with a preview, theme, and release notes.",
+        "Backplot tab: top, front, side and iso views; click a move to find its line."
+      ],
+      "zip_url": "https://github.com/jjmeforge/gcode-tuner-releases/releases/download/v2.0.0/GCODE-Tuner-v2.0.0-Windows.zip"
+    },
     {
       "version": "1.0.1",
       "date": "2026-12-10",
