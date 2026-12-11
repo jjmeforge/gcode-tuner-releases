@@ -1,7 +1,18 @@
 {
-  "latest": "2.0.2",
+  "latest": "2.0.3",
   "download_page": "https://gcode.jjme.us/",
   "releases": [
+    {
+      "version": "2.0.3",
+      "date": "2026-12-11",
+      "changes": [
+        "Viper and Fadal end home now works: both home with G28, the same codes as the Haas machines, and the ending gets its label, e.g. (BRING TO FRONT). Custom X Y Z (G53) works on both too. Posted G28 lines on the Viper no longer raise a warning.",
+        "Simulator tab: plays the program back move by move with a cycle time estimate.",
+        "Updates are checked against a published fingerprint (SHA-256) before they install."
+      ],
+      "zip_url": "https://github.com/jjmeforge/gcode-tuner-releases/releases/download/v2.0.3/GCODE-Tuner-v2.0.3-Windows.zip",
+      "sha256": "81536bb74d4914927133abd24738fce5524800fa04d67ef000ef65a8de66f04c"
+    },
     {
       "version": "2.0.2",
       "date": "2026-12-11",
