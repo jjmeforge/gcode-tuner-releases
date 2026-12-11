@@ -1,7 +1,17 @@
 {
-  "latest": "2.0.1",
+  "latest": "2.0.2",
   "download_page": "https://gcode.jjme.us/",
   "releases": [
+    {
+      "version": "2.0.2",
+      "date": "2026-12-11",
+      "changes": [
+        "Setup card is back: the clipboard button on the Tool list (or Ctrl+Shift+P) prints the card or saves it as a PDF in the job folder. It shows the job, machine, new and original program, work offsets, every tool with H/D and cut time, warnings, notes and changes.",
+        "Run time on the setup card now includes rapids, using each machine's published rapid rate, and gives a total.",
+        "Added O numbers, DNC and end home notices print as notes on the setup card, not warnings."
+      ],
+      "zip_url": "https://github.com/jjmeforge/gcode-tuner-releases/releases/download/v2.0.2/GCODE-Tuner-v2.0.2-Windows.zip"
+    },
     {
       "version": "2.0.1",
       "date": "2026-12-10",
