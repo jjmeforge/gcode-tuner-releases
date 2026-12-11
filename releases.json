@@ -1,7 +1,16 @@
 {
-  "latest": "2.0.0",
+  "latest": "2.0.1",
   "download_page": "https://gcode.jjme.us/",
   "releases": [
+    {
+      "version": "2.0.1",
+      "date": "2026-12-10",
+      "changes": [
+        "Work offset editor on the job bar: keep the offset as posted, pick G54 to G59, or type a custom one (like G154 P1 on Haas). Used when the program has one work offset.",
+        "Edited programs get a line at the top: (GCODE TUNED V2.0.1 date time)."
+      ],
+      "zip_url": "https://github.com/jjmeforge/gcode-tuner-releases/releases/download/v2.0.1/GCODE-Tuner-v2.0.1-Windows.zip"
+    },
     {
       "version": "2.0.0",
       "date": "2026-12-10",
