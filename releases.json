@@ -1,7 +1,19 @@
 {
-  "latest": "2.0.3",
+  "latest": "2.0.4",
   "download_page": "https://gcode.jjme.us/",
   "releases": [
+    {
+      "version": "2.0.4",
+      "date": "2026-12-11",
+      "changes": [
+        "VF6 file names are two digits: 01.nc, 02.nc ... A VF6 program can run with no O number.",
+        "When a program is saved under a new name (VF6 01.nc, Viper O1.nc), the original program name and O number stay in the top header: (ORIGINAL PROGRAM: NAME O1234).",
+        "Viper: programs over 500 KB get a \"DNC recommended\" note. DNC is optional there, so the file keeps its normal name.",
+        "Viper travels set to X 165, Y 63, Z 31 in (Hartford 4410 class estimate, smallest variant) so the travel check works on the Viper."
+      ],
+      "zip_url": "https://github.com/jjmeforge/gcode-tuner-releases/releases/download/v2.0.4/GCODE-Tuner-v2.0.4-Windows.zip",
+      "sha256": "1e1f04e389c28d2e5375620f30711582e066eee633509daabc8a19fe6899a8a9"
+    },
     {
       "version": "2.0.3",
       "date": "2026-12-11",
