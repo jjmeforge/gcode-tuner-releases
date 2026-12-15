@@ -1,7 +1,19 @@
 {
-  "latest": "2.0.4",
+  "latest": "2.0.5",
   "download_page": "https://gcode.jjme.us/",
   "releases": [
+    {
+      "version": "2.0.5",
+      "date": "2026-12-14",
+      "changes": [
+        "No job #? Programs now save straight into a \"GCODE TUNER\" folder (N:\\GCODE TUNER, or Documents\\GCODE TUNER), one subfolder per machine. No more folder picker.",
+        "VF6 files save as the double-digit dash number of the original name (J5606-03 ... -> 03.nc). A program with no dash number and no O number gets the next free 01, 02 ... instead of its long name.",
+        "MIN / MAX bar at the bottom: X, Y, Z, spindle speed and feed of the shown program. It works it out in the background (shows \"Calculating...\") and keeps the answer until the program changes.",
+        "Changing the machine changes every ticked program to that machine too."
+      ],
+      "zip_url": "https://github.com/jjmeforge/gcode-tuner-releases/releases/download/v2.0.5/GCODE-Tuner-v2.0.5-Windows.zip",
+      "sha256": "d0503322836f1139110bdffb7c72b2a5c7f2905477270b5d0c77bdaa80ae2545"
+    },
     {
       "version": "2.0.4",
       "date": "2026-12-11",
