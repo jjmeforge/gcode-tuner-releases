@@ -1,7 +1,16 @@
 {
-  "latest": "2.0.6",
+  "latest": "2.0.7",
   "download_page": "https://gcode.jjme.us/",
   "releases": [
+    {
+      "version": "2.0.7",
+      "date": "2026-12-17",
+      "changes": [
+        "Replaced the Backplot tab with Simulator; top navigation is now Tuner | Simulator | Settings."
+      ],
+      "zip_url": "https://github.com/jjmeforge/gcode-tuner-releases/releases/download/v2.0.7/GCODE-Tuner-v2.0.7-Windows.zip",
+      "sha256": "32de6633b2574fad8e533d9f50f87bf60965ab7ba6c7cdaf1ecd124632b9b42c"
+    },
     {
       "version": "2.0.6",
       "date": "2026-12-16",
