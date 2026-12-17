@@ -1,7 +1,19 @@
 {
-  "latest": "2.0.5",
+  "latest": "2.0.6",
   "download_page": "https://gcode.jjme.us/",
   "releases": [
+    {
+      "version": "2.0.6",
+      "date": "2026-12-16",
+      "changes": [
+        "Custom work offset is now checked per machine. Haas: G54-G59 or G154 P1-P99. Viper: G54-G59 only. Fadal: locked, no change allowed. Anything else (G28, G43, G90, G53, G92, G54.1) is refused with a warning and the program stays as posted.",
+        "G54.1 Pn is now recognized as a work offset (setup card and offset checks). A program that contains it is never rewritten by the work offset setting.",
+        "New warnings on every program that has G10 L2/L20, a #52xx write, or an M98/G65 call: the work offset setting cannot see what they do, so check the offsets by hand.",
+        "Save setup card as PDF no longer replaces an existing file. It saves as \"name (2).pdf\" instead."
+      ],
+      "zip_url": "https://github.com/jjmeforge/gcode-tuner-releases/releases/download/v2.0.6/GCODE-Tuner-v2.0.6-Windows.zip",
+      "sha256": "abc7bd55c210c1c7163986ef2d071f93e733c48576623917a30529ae184e6fe1"
+    },
     {
       "version": "2.0.5",
       "date": "2026-12-14",
